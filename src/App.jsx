@@ -1,14 +1,14 @@
 import './App.css'
-import Note from './Components/Note.jsx';
+import ControlersConsole from './components/ControlersConsole.jsx';
+import NotesList from './Components/NotesList.jsx';
 
 function App() {
 
   return (
     <>
-      <div>
-        <h1>Notes Webapp</h1>
-        <Note />
-      </div>
+      <titel id="title">Notes Webapp</titel>
+      <NotesList></NotesList>
+      <ControlersConsole />
     </>
   )
 }

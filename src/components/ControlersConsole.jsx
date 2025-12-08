@@ -1,13 +1,14 @@
-import React from "react";
-import note from "./Note.jsx";
+import React from 'react'
 
-const ControlersConsole = () => {
-
+const ControlersConsole = ({ onCreateClick }) => {
     return (
-        <button className="absolute bottom-10 right-10 center border-2 border-black p-5 rounded-md bg-gray-200 hover:bg-gray-300 cursor-pointer">
+        <button
+            onClick={onCreateClick}
+            className="fixed bottom-6 right-6 bg-green-500 text-white px-5 py-3 rounded-full shadow-lg"
+        >
             CREATE
         </button>
     )
 }
 
-export default ControlersConsole;
+export default ControlersConsole
